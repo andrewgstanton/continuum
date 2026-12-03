@@ -27,11 +27,14 @@
       "description": null,
       "image": "https://continuum-memorials-api.andrewgstanton.workers.dev/api/orders/CM-B3A42BC2FCD3/image",
       "bitcoin": {
-        "txid": "",
+        "txid": "fddd00e9c41fbccc6325cfc4f50b84d2b1fa0f20842e6bfdb2f017b039a9c169",
         "psbt": "",
-        "extracted_inscription": "",
-        "preview_inscription": "FABIO MORETZSOHN DE CASTRO JR\nOCT 19, 1964-JAN 6, 2020\nHUSBAND, FATHER, FRIEND"
-      }
+        "extracted_inscription": "FABIO MORETZSOHN DE CASTRO JR\nOCT 19, 1964-JAN 6, 2020\nHUSBAND, FATHER, FRIEND",
+        "preview_inscription": ""
+      },
+      "nostr": {
+        "event_id": "ef08ce2ae35ecd77bbaee810272ea2fe8257a083f1c05fc4ebe5da8c3f723253"
+      }      
     },
     {
       "id": "cm-16c2683d30b3",

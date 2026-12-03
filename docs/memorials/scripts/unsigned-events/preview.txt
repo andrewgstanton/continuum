@@ -1,3 +1,27 @@
+=== cm-b3a42bc2fcd3 ===
+
+In loving memory of Fabio Moretzsohn de Castro
+
+https://continuum-memorials-api.andrewgstanton.workers.dev/api/orders/CM-B3A42BC2FCD3/image
+
+Recorded on Bitcoin
+
+FABIO MORETZSOHN DE CASTRO JR
+OCT 19, 1964-JAN 6, 2020
+HUSBAND, FATHER, FRIEND
+
+Permanently recorded on the Bitcoin network
+
+View this memorial:
+https://mycontinuum.xyz/memorials/?txid=fddd00e9c41fbccc6325cfc4f50b84d2b1fa0f20842e6bfdb2f017b039a9c169
+
+Verify on Bitcoin:
+mempool.space:
+https://mempool.space/tx/fddd00e9c41fbccc6325cfc4f50b84d2b1fa0f20842e6bfdb2f017b039a9c169
+
+Blockstream:
+https://blockstream.info/tx/fddd00e9c41fbccc6325cfc4f50b84d2b1fa0f20842e6bfdb2f017b039a9c169
+
 === cm-16c2683d30b3 ===
 
 NCS November 19, 2026
