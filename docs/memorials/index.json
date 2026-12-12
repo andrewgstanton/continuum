@@ -23,7 +23,9 @@
       "title": "In loving memory of Fabio Moretzsohn de Castro",
       "status": "published",
       "visibility": "public",
-      "collections": [],
+      "collections": [
+        "stanton-family"
+      ],
       "description": null,
       "image": "https://continuum-memorials-api.andrewgstanton.workers.dev/api/orders/CM-B3A42BC2FCD3/image",
       "bitcoin": {
